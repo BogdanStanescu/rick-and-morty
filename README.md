@@ -59,7 +59,7 @@ tests/        Component and page tests
 
 ## Run it locally
 
-You need Node.js 18.17 or newer and [pnpm](https://pnpm.io).
+You need Node.js 22 or newer and [pnpm](https://pnpm.io).
 
 ```bash
 pnpm install
