@@ -1,5 +1,6 @@
 "use client";
 
+import { Analytics } from "@vercel/analytics/next";
 import Footer from "@/components/footer";
 import Header from "@/components/header";
 import ApolloProvider from "@/providers/apollo";
@@ -32,6 +33,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </Box>
           </ChakraProvider>
         </ApolloProvider>
+        <Analytics />
       </body>
     </html>
   );
