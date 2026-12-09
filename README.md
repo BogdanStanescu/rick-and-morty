@@ -35,13 +35,13 @@ flowchart LR
     Apollo -- "loading, error or data" --> Page
 ```
 
-| Layer | Choice |
-| --- | --- |
+| Layer     | Choice                                                       |
+| --------- | ------------------------------------------------------------ |
 | Framework | Next.js 14 (App Router), React 18, TypeScript in strict mode |
-| Data | Apollo Client 3 against the public GraphQL endpoint |
-| UI | Chakra UI 2 |
-| Tests | Vitest, Testing Library, Apollo `MockedProvider` |
-| Delivery | GitHub Actions (lint, tests, build) and Vercel (hosting) |
+| Data      | Apollo Client 3 against the public GraphQL endpoint          |
+| UI        | Chakra UI 2                                                  |
+| Tests     | Vitest, Testing Library, Apollo `MockedProvider`             |
+| Delivery  | GitHub Actions (lint, tests, build) and Vercel (hosting)     |
 
 ```text
 app/          Routes: the home page, three lists and three detail pages
@@ -76,13 +76,13 @@ pnpm dev
 
 Then open [http://localhost:3000](http://localhost:3000). The API is public, so there are no environment variables or keys to set up.
 
-| Command | What it does |
-| --- | --- |
-| `pnpm dev` | Starts the development server |
-| `pnpm build` | Builds for production |
-| `pnpm start` | Serves the production build |
-| `pnpm lint` | Runs ESLint with the Next.js rules |
-| `pnpm test` | Runs the test suite once |
+| Command      | What it does                       |
+| ------------ | ---------------------------------- |
+| `pnpm dev`   | Starts the development server      |
+| `pnpm build` | Builds for production              |
+| `pnpm start` | Serves the production build        |
+| `pnpm lint`  | Runs ESLint with the Next.js rules |
+| `pnpm test`  | Runs the test suite once           |
 
 ## Tests and CI
 

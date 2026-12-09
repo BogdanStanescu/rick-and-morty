@@ -16,7 +16,7 @@ const buildCharacter = (id: string, name: string) => ({
 
 const buildCharactersResponse = (
   page: number,
-  characters: ReturnType<typeof buildCharacter>[]
+  characters: ReturnType<typeof buildCharacter>[],
 ) => ({
   request: { query: GET_CHARACTERS, variables: { page } },
   result: {
@@ -50,14 +50,14 @@ describe("Characters page", () => {
     renderWithProviders(<Characters />, [firstPage]);
 
     expect(
-      await screen.findByRole("heading", { name: "Rick Sanchez" })
+      await screen.findByRole("heading", { name: "Rick Sanchez" }),
     ).toBeInTheDocument();
     expect(
-      screen.getByRole("heading", { name: "Morty Smith" })
+      screen.getByRole("heading", { name: "Morty Smith" }),
     ).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Rick Sanchez/ })).toHaveAttribute(
       "href",
-      "/characters/1"
+      "/characters/1",
     );
   });
 
@@ -69,10 +69,10 @@ describe("Characters page", () => {
     await user.click(await screen.findByRole("button", { name: "Next" }));
 
     expect(
-      await screen.findByRole("heading", { name: "Summer Smith" })
+      await screen.findByRole("heading", { name: "Summer Smith" }),
     ).toBeInTheDocument();
     expect(
-      screen.queryByRole("heading", { name: "Rick Sanchez" })
+      screen.queryByRole("heading", { name: "Rick Sanchez" }),
     ).not.toBeInTheDocument();
     expect(screen.getByRole("button", { name: "Next" })).toBeDisabled();
   });
@@ -86,7 +86,7 @@ describe("Characters page", () => {
     ]);
 
     expect(
-      await screen.findByText("Something went wrong...")
+      await screen.findByText("Something went wrong..."),
     ).toBeInTheDocument();
   });
 });

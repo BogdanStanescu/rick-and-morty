@@ -7,7 +7,7 @@ import { renderWithProviders } from "./render-with-providers";
 describe("Pagination", () => {
   it("disables Previous on the first page", () => {
     renderWithProviders(
-      <Pagination currentPage={1} totalPages={3} onPageChange={vi.fn()} />
+      <Pagination currentPage={1} totalPages={3} onPageChange={vi.fn()} />,
     );
 
     expect(screen.getByRole("button", { name: "Previous" })).toBeDisabled();
@@ -16,7 +16,7 @@ describe("Pagination", () => {
 
   it("disables Next on the last page", () => {
     renderWithProviders(
-      <Pagination currentPage={3} totalPages={3} onPageChange={vi.fn()} />
+      <Pagination currentPage={3} totalPages={3} onPageChange={vi.fn()} />,
     );
 
     expect(screen.getByRole("button", { name: "Previous" })).toBeEnabled();
@@ -28,7 +28,7 @@ describe("Pagination", () => {
     const onPageChange = vi.fn();
 
     renderWithProviders(
-      <Pagination currentPage={2} totalPages={3} onPageChange={onPageChange} />
+      <Pagination currentPage={2} totalPages={3} onPageChange={onPageChange} />,
     );
 
     await user.click(screen.getByRole("button", { name: "Previous" }));

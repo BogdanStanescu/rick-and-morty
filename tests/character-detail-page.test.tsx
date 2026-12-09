@@ -55,7 +55,7 @@ describe("Character detail page", () => {
     renderWithProviders(<CharacterDetail />, [characterResponse]);
 
     expect(
-      await screen.findByRole("heading", { name: "Rick Sanchez" })
+      await screen.findByRole("heading", { name: "Rick Sanchez" }),
     ).toBeInTheDocument();
     expect(screen.getByText("Earth (C-137)")).toBeInTheDocument();
     expect(screen.getByText("Citadel of Ricks")).toBeInTheDocument();
@@ -72,7 +72,7 @@ describe("Character detail page", () => {
     ]);
 
     expect(
-      await screen.findByText("Something went wrong...")
+      await screen.findByText("Something went wrong..."),
     ).toBeInTheDocument();
   });
 });
