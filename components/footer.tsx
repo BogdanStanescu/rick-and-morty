@@ -17,7 +17,11 @@ export default function Footer() {
     >
       <Flex height="60px" justify="center" alignItems="center" px={4}>
         <Text fontWeight="medium" fontSize="large" color="white">
-          Built by{" "}
+          Crafted with{" "}
+          <span role="img" aria-label="love">
+            ❤️
+          </span>{" "}
+          by{" "}
           <Link
             href={PORTFOLIO_URL}
             target="_blank"
