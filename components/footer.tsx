@@ -1,8 +1,9 @@
 "use client";
 
 import { Link } from "@chakra-ui/next-js";
-import { Box, Flex, Text, Icon } from "@chakra-ui/react";
-import { FaHeart } from "react-icons/fa";
+import { Box, Flex, Text } from "@chakra-ui/react";
+
+const PORTFOLIO_URL = "https://bogdanstanescu.com";
 
 export default function Footer() {
   return (
@@ -16,14 +17,15 @@ export default function Footer() {
     >
       <Flex height="60px" justify="center" alignItems="center" px={4}>
         <Text fontWeight="medium" fontSize="large" color="white">
-          Crafted with <Icon as={FaHeart} color="red" mx={1} /> by{" "}
+          Built by{" "}
           <Link
-            href="https://www.linkedin.com/in/bogdanstanescu/"
+            href={PORTFOLIO_URL}
             target="_blank"
+            rel="noopener"
             textDecoration="underline"
             color="blue.300"
           >
-            Stănescu Bogdan
+            Bogdan Stanescu
           </Link>
         </Text>
       </Flex>
