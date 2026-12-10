@@ -8,6 +8,8 @@ Browse every character, episode and location in _Rick and Morty_, built on a pub
 
 [Live demo](https://rick-and-morty-two-amber.vercel.app) · [What it does](#what-it-does) · [How it works](#how-it-works) · [Run it locally](#run-it-locally)
 
+Case study: [bogdanstanescu.com/projects/rick-and-morty-explorer](https://bogdanstanescu.com/projects/rick-and-morty-explorer) · Built by [Bogdan Stanescu](https://bogdanstanescu.com)
+
 </div>
 
 A Next.js app for browsing every character, episode and location in _Rick and Morty_ and following the links between them. It reads from the public [Rick and Morty GraphQL API](https://rickandmortyapi.com/graphql).
